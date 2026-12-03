@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+runs/
+artifacts/
+data/demo/
+.ipynb_checkpoints/
+spark-warehouse/
+derby.log
+metastore_db/

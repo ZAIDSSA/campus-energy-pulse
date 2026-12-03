@@ -1,0 +1,55 @@
+name: Run Campus Energy Pulse
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'src/**'
+      - 'tests/**'
+      - 'scripts/**'
+      - 'requirements.txt'
+      - 'Campus_Energy_Pulse.ipynb'
+      - '.github/workflows/verify.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: campus-energy-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  native-delta:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      PYSPARK_PYTHON: python
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Install pinned runtime
+        run: python -m pip install -r requirements.txt
+      - name: Execute notebook and real Delta acceptance tests
+        run: python scripts/execute_notebook.py
+      - name: Curate verified output samples
+        run: python scripts/curate_evidence.py
+      - name: Publish successful evidence
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add evidence
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish verified Delta acceptance and seven-day energy outputs'
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: campus-energy-execution-${{ github.sha }}
+          path: artifacts/
+          retention-days: 30

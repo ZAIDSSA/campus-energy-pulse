@@ -1,0 +1,33 @@
+{
+  "kind": "fixture",
+  "seed": 214,
+  "time_zone": "Asia/Riyadh",
+  "interval_minutes": 15,
+  "metering": "24 hours every day, independent of occupancy",
+  "local_dates": [
+    "2026-01-04",
+    "2026-01-05"
+  ],
+  "batches": [
+    {
+      "batch_id": "batch_01",
+      "available_at": "2026-01-03T22:10:00Z",
+      "file": "batches/batch_01.jsonl"
+    },
+    {
+      "batch_id": "batch_02",
+      "available_at": "2026-01-03T22:15:00Z",
+      "file": "batches/batch_02.jsonl"
+    },
+    {
+      "batch_id": "batch_03",
+      "available_at": "2026-01-03T22:20:00Z",
+      "file": "batches/batch_03.jsonl"
+    },
+    {
+      "batch_id": "batch_04",
+      "available_at": "2026-01-04T23:00:00Z",
+      "file": "batches/batch_04.jsonl"
+    }
+  ]
+}

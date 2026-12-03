@@ -1,0 +1,4 @@
+meter_id,building_id,building_type,high_kwh_threshold
+M1,B1,Library,20
+M2,B2,Laboratory,20
+M3,B3,Teaching,20
