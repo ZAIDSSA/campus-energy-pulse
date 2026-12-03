@@ -1,0 +1,33 @@
+{
+  "indicator": {
+    "building_id": "B1",
+    "local_date": "2026-01-05",
+    "total_kwh": "917.472",
+    "spike_intervals": 1,
+    "expected_intervals": 96,
+    "accepted_intervals": 96,
+    "coverage_pct": 100.0,
+    "is_partial": false
+  },
+  "contributing_reading": {
+    "meter_id": "M1",
+    "interval_start": "2026-01-05T18:00:00Z",
+    "revision": 1,
+    "event_id": "e-1-180",
+    "received_at": "2026-01-05T18:16:00Z",
+    "kwh": "28.000",
+    "batch_id": "batch_04",
+    "receipt_id": "895d67d1b66bf9b20b7526579a7fa470a5cc62444cf1443332e92f806e45b49e",
+    "first_available_at": "2026-01-05T21:10:00Z"
+  },
+  "bronze": {
+    "receipt_id": "895d67d1b66bf9b20b7526579a7fa470a5cc62444cf1443332e92f806e45b49e",
+    "batch_id": "batch_04",
+    "line_number": 109,
+    "source": "batches/batch_04.jsonl",
+    "raw_line": "{\"event_id\": \"e-1-180\", \"interval_start\": \"2026-01-05T18:00:00Z\", \"kwh\": 28, \"meter_id\": \"M1\", \"received_at\": \"2026-01-05T18:16:00Z\", \"revision\": 1}\n",
+    "received_at": "2026-01-05T18:16:00Z",
+    "ingested_at": "2026-12-03T17:25:03.716633Z",
+    "pipeline_available_at": "2026-01-05T21:10:00Z"
+  }
+}

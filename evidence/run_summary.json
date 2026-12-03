@@ -1,0 +1,36 @@
+{
+  "source_commit": "54e382a8e4ab8b6a6c19e559615ba843ead8fd28",
+  "python": "3.12.16",
+  "spark": "3.5.8",
+  "delta_spark": "3.3.3",
+  "acceptance_checks": 12,
+  "all_passed": true,
+  "demo_buildings": 3,
+  "demo_days": 7,
+  "current_unique_readings": 1920,
+  "gold_rows": 21,
+  "features_rows": 42,
+  "quarantine_records": 2,
+  "missing_day": {
+    "building_id": "B3",
+    "local_date": "2026-01-07",
+    "total_kwh": null,
+    "spike_intervals": 0,
+    "expected_intervals": 96,
+    "accepted_intervals": 0,
+    "coverage_pct": 0.0,
+    "is_partial": true
+  },
+  "actual_zero_day": {
+    "building_id": "B2",
+    "local_date": "2026-01-08",
+    "total_kwh": "0.000",
+    "spike_intervals": 0,
+    "expected_intervals": 96,
+    "accepted_intervals": 96,
+    "coverage_pct": 100.0,
+    "is_partial": false
+  },
+  "bronze_receipts": 1924,
+  "checkpoint_batches": 14
+}

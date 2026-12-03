@@ -1,0 +1,110 @@
+[
+  {
+    "meter_id": "M1",
+    "prediction_at": "2026-01-03T22:10:00Z",
+    "last_known_kwh": "12.000",
+    "mean_last_four_kwh": 11.0,
+    "window_readings": 2,
+    "window_incomplete": true,
+    "is_operating_hours": false
+  },
+  {
+    "meter_id": "M1",
+    "prediction_at": "2026-01-03T22:15:00Z",
+    "last_known_kwh": "12.000",
+    "mean_last_four_kwh": 12.0,
+    "window_readings": 1,
+    "window_incomplete": true,
+    "is_operating_hours": false
+  },
+  {
+    "meter_id": "M1",
+    "prediction_at": "2026-01-03T22:20:00Z",
+    "last_known_kwh": "16.000",
+    "mean_last_four_kwh": 16.0,
+    "window_readings": 1,
+    "window_incomplete": true,
+    "is_operating_hours": false
+  },
+  {
+    "meter_id": "M1",
+    "prediction_at": "2026-01-04T23:00:00Z",
+    "last_known_kwh": "24.000",
+    "mean_last_four_kwh": null,
+    "window_readings": 0,
+    "window_incomplete": true,
+    "is_operating_hours": false
+  },
+  {
+    "meter_id": "M2",
+    "prediction_at": "2026-01-03T22:10:00Z",
+    "last_known_kwh": "7.000",
+    "mean_last_four_kwh": 7.0,
+    "window_readings": 1,
+    "window_incomplete": true,
+    "is_operating_hours": false
+  },
+  {
+    "meter_id": "M2",
+    "prediction_at": "2026-01-03T22:15:00Z",
+    "last_known_kwh": "7.000",
+    "mean_last_four_kwh": null,
+    "window_readings": 0,
+    "window_incomplete": true,
+    "is_operating_hours": false
+  },
+  {
+    "meter_id": "M2",
+    "prediction_at": "2026-01-03T22:20:00Z",
+    "last_known_kwh": "7.000",
+    "mean_last_four_kwh": null,
+    "window_readings": 0,
+    "window_incomplete": true,
+    "is_operating_hours": false
+  },
+  {
+    "meter_id": "M2",
+    "prediction_at": "2026-01-04T23:00:00Z",
+    "last_known_kwh": "7.000",
+    "mean_last_four_kwh": null,
+    "window_readings": 0,
+    "window_incomplete": true,
+    "is_operating_hours": false
+  },
+  {
+    "meter_id": "M3",
+    "prediction_at": "2026-01-03T22:10:00Z",
+    "last_known_kwh": null,
+    "mean_last_four_kwh": null,
+    "window_readings": 0,
+    "window_incomplete": true,
+    "is_operating_hours": false
+  },
+  {
+    "meter_id": "M3",
+    "prediction_at": "2026-01-03T22:15:00Z",
+    "last_known_kwh": null,
+    "mean_last_four_kwh": null,
+    "window_readings": 0,
+    "window_incomplete": true,
+    "is_operating_hours": false
+  },
+  {
+    "meter_id": "M3",
+    "prediction_at": "2026-01-03T22:20:00Z",
+    "last_known_kwh": null,
+    "mean_last_four_kwh": null,
+    "window_readings": 0,
+    "window_incomplete": true,
+    "is_operating_hours": false
+  },
+  {
+    "meter_id": "M3",
+    "prediction_at": "2026-01-04T23:00:00Z",
+    "last_known_kwh": null,
+    "mean_last_four_kwh": null,
+    "window_readings": 0,
+    "window_incomplete": true,
+    "is_operating_hours": false
+  }
+]

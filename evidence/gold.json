@@ -1,0 +1,212 @@
+[
+  {
+    "building_id": "B1",
+    "local_date": "2026-01-04",
+    "total_kwh": "909.576",
+    "spike_intervals": 0,
+    "expected_intervals": 96,
+    "accepted_intervals": 96,
+    "coverage_pct": 100.0,
+    "is_partial": false
+  },
+  {
+    "building_id": "B1",
+    "local_date": "2026-01-05",
+    "total_kwh": "917.472",
+    "spike_intervals": 1,
+    "expected_intervals": 96,
+    "accepted_intervals": 96,
+    "coverage_pct": 100.0,
+    "is_partial": false
+  },
+  {
+    "building_id": "B1",
+    "local_date": "2026-01-06",
+    "total_kwh": "901.160",
+    "spike_intervals": 0,
+    "expected_intervals": 96,
+    "accepted_intervals": 96,
+    "coverage_pct": 100.0,
+    "is_partial": false
+  },
+  {
+    "building_id": "B1",
+    "local_date": "2026-01-07",
+    "total_kwh": "894.214",
+    "spike_intervals": 0,
+    "expected_intervals": 96,
+    "accepted_intervals": 96,
+    "coverage_pct": 100.0,
+    "is_partial": false
+  },
+  {
+    "building_id": "B1",
+    "local_date": "2026-01-08",
+    "total_kwh": "890.519",
+    "spike_intervals": 0,
+    "expected_intervals": 96,
+    "accepted_intervals": 96,
+    "coverage_pct": 100.0,
+    "is_partial": false
+  },
+  {
+    "building_id": "B1",
+    "local_date": "2026-01-09",
+    "total_kwh": "900.403",
+    "spike_intervals": 0,
+    "expected_intervals": 96,
+    "accepted_intervals": 96,
+    "coverage_pct": 100.0,
+    "is_partial": false
+  },
+  {
+    "building_id": "B1",
+    "local_date": "2026-01-10",
+    "total_kwh": "899.982",
+    "spike_intervals": 0,
+    "expected_intervals": 96,
+    "accepted_intervals": 96,
+    "coverage_pct": 100.0,
+    "is_partial": false
+  },
+  {
+    "building_id": "B2",
+    "local_date": "2026-01-04",
+    "total_kwh": "1088.532",
+    "spike_intervals": 0,
+    "expected_intervals": 96,
+    "accepted_intervals": 96,
+    "coverage_pct": 100.0,
+    "is_partial": false
+  },
+  {
+    "building_id": "B2",
+    "local_date": "2026-01-05",
+    "total_kwh": "1084.925",
+    "spike_intervals": 0,
+    "expected_intervals": 96,
+    "accepted_intervals": 96,
+    "coverage_pct": 100.0,
+    "is_partial": false
+  },
+  {
+    "building_id": "B2",
+    "local_date": "2026-01-06",
+    "total_kwh": "1091.058",
+    "spike_intervals": 0,
+    "expected_intervals": 96,
+    "accepted_intervals": 96,
+    "coverage_pct": 100.0,
+    "is_partial": false
+  },
+  {
+    "building_id": "B2",
+    "local_date": "2026-01-07",
+    "total_kwh": "1084.119",
+    "spike_intervals": 0,
+    "expected_intervals": 96,
+    "accepted_intervals": 96,
+    "coverage_pct": 100.0,
+    "is_partial": false
+  },
+  {
+    "building_id": "B2",
+    "local_date": "2026-01-08",
+    "total_kwh": "0.000",
+    "spike_intervals": 0,
+    "expected_intervals": 96,
+    "accepted_intervals": 96,
+    "coverage_pct": 100.0,
+    "is_partial": false
+  },
+  {
+    "building_id": "B2",
+    "local_date": "2026-01-09",
+    "total_kwh": "1083.549",
+    "spike_intervals": 0,
+    "expected_intervals": 96,
+    "accepted_intervals": 96,
+    "coverage_pct": 100.0,
+    "is_partial": false
+  },
+  {
+    "building_id": "B2",
+    "local_date": "2026-01-10",
+    "total_kwh": "1092.669",
+    "spike_intervals": 0,
+    "expected_intervals": 96,
+    "accepted_intervals": 96,
+    "coverage_pct": 100.0,
+    "is_partial": false
+  },
+  {
+    "building_id": "B3",
+    "local_date": "2026-01-04",
+    "total_kwh": "1289.388",
+    "spike_intervals": 0,
+    "expected_intervals": 96,
+    "accepted_intervals": 96,
+    "coverage_pct": 100.0,
+    "is_partial": false
+  },
+  {
+    "building_id": "B3",
+    "local_date": "2026-01-05",
+    "total_kwh": "1270.169",
+    "spike_intervals": 0,
+    "expected_intervals": 96,
+    "accepted_intervals": 96,
+    "coverage_pct": 100.0,
+    "is_partial": false
+  },
+  {
+    "building_id": "B3",
+    "local_date": "2026-01-06",
+    "total_kwh": "1278.641",
+    "spike_intervals": 0,
+    "expected_intervals": 96,
+    "accepted_intervals": 96,
+    "coverage_pct": 100.0,
+    "is_partial": false
+  },
+  {
+    "building_id": "B3",
+    "local_date": "2026-01-07",
+    "total_kwh": null,
+    "spike_intervals": 0,
+    "expected_intervals": 96,
+    "accepted_intervals": 0,
+    "coverage_pct": 0.0,
+    "is_partial": true
+  },
+  {
+    "building_id": "B3",
+    "local_date": "2026-01-08",
+    "total_kwh": "1282.152",
+    "spike_intervals": 0,
+    "expected_intervals": 96,
+    "accepted_intervals": 96,
+    "coverage_pct": 100.0,
+    "is_partial": false
+  },
+  {
+    "building_id": "B3",
+    "local_date": "2026-01-09",
+    "total_kwh": "1272.296",
+    "spike_intervals": 0,
+    "expected_intervals": 96,
+    "accepted_intervals": 96,
+    "coverage_pct": 100.0,
+    "is_partial": false
+  },
+  {
+    "building_id": "B3",
+    "local_date": "2026-01-10",
+    "total_kwh": "1274.808",
+    "spike_intervals": 0,
+    "expected_intervals": 96,
+    "accepted_intervals": 96,
+    "coverage_pct": 100.0,
+    "is_partial": false
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "receipt_id": "9358dc03ad561233373e468928855cc2be5a171353e1eeda279a4c40f85e75e1",
+    "batch_id": "batch_04",
+    "raw_line": "{\"event_id\": \"stale\", \"interval_start\": \"2026-01-03T21:15:00Z\", \"kwh\": 9.0, \"meter_id\": \"M1\", \"received_at\": \"2026-01-05T21:09:00Z\", \"revision\": 1}\n",
+    "reasons": "REVISION_CONFLICT"
+  },
+  {
+    "receipt_id": "e9526f12b01040d17d46f1206d60788fd6661bb2bb9ecb98cee3f1b6183a375d",
+    "batch_id": "batch_01",
+    "raw_line": "{\"event_id\": \"invalid-negative\", \"interval_start\": \"2026-01-03T21:30:00Z\", \"kwh\": -4, \"meter_id\": \"M1\", \"received_at\": \"2026-01-03T21:46:00Z\", \"revision\": 1}\n",
+    "reasons": "NEGATIVE_KWH"
+  }
+]

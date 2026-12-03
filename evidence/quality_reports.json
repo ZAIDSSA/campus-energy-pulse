@@ -1,0 +1,390 @@
+[
+  {
+    "batch_id": "batch_01",
+    "available_at": "2026-01-04T09:10:00Z",
+    "received_messages": 145,
+    "duplicate_messages": 1,
+    "rejected_messages": 1,
+    "new_reading_updates": 143,
+    "corrected_reading_updates": 0,
+    "stale_messages": 0,
+    "late_valid_messages": 131,
+    "affected_building_days": [
+      [
+        "B1",
+        "2026-01-04"
+      ],
+      [
+        "B2",
+        "2026-01-04"
+      ],
+      [
+        "B3",
+        "2026-01-04"
+      ]
+    ],
+    "current_unique_readings": 143,
+    "silver_delta_version": 1,
+    "source_sha256": "5c1f4ad846b2344852ee8b19f3a1499fdf1c260b16f0501e8599b600a25fb3c5"
+  },
+  {
+    "batch_id": "batch_02",
+    "available_at": "2026-01-04T21:10:00Z",
+    "received_messages": 144,
+    "duplicate_messages": 0,
+    "rejected_messages": 0,
+    "new_reading_updates": 144,
+    "corrected_reading_updates": 0,
+    "stale_messages": 0,
+    "late_valid_messages": 132,
+    "affected_building_days": [
+      [
+        "B1",
+        "2026-01-04"
+      ],
+      [
+        "B2",
+        "2026-01-04"
+      ],
+      [
+        "B3",
+        "2026-01-04"
+      ]
+    ],
+    "current_unique_readings": 287,
+    "silver_delta_version": 2,
+    "source_sha256": "063d8ae127e5dda0a1825465859b431f7b16b215e7005a12ee3f5612c2d66ec5"
+  },
+  {
+    "batch_id": "batch_03",
+    "available_at": "2026-01-05T09:10:00Z",
+    "received_messages": 146,
+    "duplicate_messages": 0,
+    "rejected_messages": 0,
+    "new_reading_updates": 145,
+    "corrected_reading_updates": 1,
+    "stale_messages": 0,
+    "late_valid_messages": 134,
+    "affected_building_days": [
+      [
+        "B1",
+        "2026-01-04"
+      ],
+      [
+        "B1",
+        "2026-01-05"
+      ],
+      [
+        "B2",
+        "2026-01-05"
+      ],
+      [
+        "B3",
+        "2026-01-05"
+      ]
+    ],
+    "current_unique_readings": 432,
+    "silver_delta_version": 3,
+    "source_sha256": "5bdab13bfac4fb01fdf55c064b7c403cfbf1f2d6c5b9c354ae24b0a6a1fecdd0"
+  },
+  {
+    "batch_id": "batch_04",
+    "available_at": "2026-01-05T21:10:00Z",
+    "received_messages": 145,
+    "duplicate_messages": 0,
+    "rejected_messages": 1,
+    "new_reading_updates": 144,
+    "corrected_reading_updates": 0,
+    "stale_messages": 0,
+    "late_valid_messages": 132,
+    "affected_building_days": [
+      [
+        "B1",
+        "2026-01-05"
+      ],
+      [
+        "B2",
+        "2026-01-05"
+      ],
+      [
+        "B3",
+        "2026-01-05"
+      ]
+    ],
+    "current_unique_readings": 576,
+    "silver_delta_version": 4,
+    "source_sha256": "c58311c23a693920f0107961b6f5a51be9122050fc70cdf14fce74f8ada29091"
+  },
+  {
+    "batch_id": "batch_05",
+    "available_at": "2026-01-06T09:10:00Z",
+    "received_messages": 144,
+    "duplicate_messages": 0,
+    "rejected_messages": 0,
+    "new_reading_updates": 144,
+    "corrected_reading_updates": 0,
+    "stale_messages": 0,
+    "late_valid_messages": 132,
+    "affected_building_days": [
+      [
+        "B1",
+        "2026-01-06"
+      ],
+      [
+        "B2",
+        "2026-01-06"
+      ],
+      [
+        "B3",
+        "2026-01-06"
+      ]
+    ],
+    "current_unique_readings": 720,
+    "silver_delta_version": 5,
+    "source_sha256": "079ee70402aeef984bdc91f20e8e585c79a90f0ccc5a71b3ac9e8b2c986edf19"
+  },
+  {
+    "batch_id": "batch_06",
+    "available_at": "2026-01-06T21:10:00Z",
+    "received_messages": 144,
+    "duplicate_messages": 0,
+    "rejected_messages": 0,
+    "new_reading_updates": 144,
+    "corrected_reading_updates": 0,
+    "stale_messages": 0,
+    "late_valid_messages": 132,
+    "affected_building_days": [
+      [
+        "B1",
+        "2026-01-06"
+      ],
+      [
+        "B2",
+        "2026-01-06"
+      ],
+      [
+        "B3",
+        "2026-01-06"
+      ]
+    ],
+    "current_unique_readings": 864,
+    "silver_delta_version": 6,
+    "source_sha256": "696005a2bb51da3a82c09e5d5fc86c9c584e0acce6a560262e12e1baf7a82307"
+  },
+  {
+    "batch_id": "batch_07",
+    "available_at": "2026-01-07T09:10:00Z",
+    "received_messages": 96,
+    "duplicate_messages": 0,
+    "rejected_messages": 0,
+    "new_reading_updates": 96,
+    "corrected_reading_updates": 0,
+    "stale_messages": 0,
+    "late_valid_messages": 88,
+    "affected_building_days": [
+      [
+        "B1",
+        "2026-01-07"
+      ],
+      [
+        "B2",
+        "2026-01-07"
+      ]
+    ],
+    "current_unique_readings": 960,
+    "silver_delta_version": 7,
+    "source_sha256": "5c6d43b03208a3073a98e0c8621ecbcb6ae0c4452fc26749e4c99c9f96fcb963"
+  },
+  {
+    "batch_id": "batch_08",
+    "available_at": "2026-01-07T21:10:00Z",
+    "received_messages": 96,
+    "duplicate_messages": 0,
+    "rejected_messages": 0,
+    "new_reading_updates": 96,
+    "corrected_reading_updates": 0,
+    "stale_messages": 0,
+    "late_valid_messages": 88,
+    "affected_building_days": [
+      [
+        "B1",
+        "2026-01-07"
+      ],
+      [
+        "B2",
+        "2026-01-07"
+      ]
+    ],
+    "current_unique_readings": 1056,
+    "silver_delta_version": 8,
+    "source_sha256": "9bcf06fe677af2fc6d2cd9f2bfac44a92597501244ca97e81a571e7443427d5e"
+  },
+  {
+    "batch_id": "batch_09",
+    "available_at": "2026-01-08T09:10:00Z",
+    "received_messages": 144,
+    "duplicate_messages": 0,
+    "rejected_messages": 0,
+    "new_reading_updates": 144,
+    "corrected_reading_updates": 0,
+    "stale_messages": 0,
+    "late_valid_messages": 132,
+    "affected_building_days": [
+      [
+        "B1",
+        "2026-01-08"
+      ],
+      [
+        "B2",
+        "2026-01-08"
+      ],
+      [
+        "B3",
+        "2026-01-08"
+      ]
+    ],
+    "current_unique_readings": 1200,
+    "silver_delta_version": 9,
+    "source_sha256": "4f7842ae9aeb808158ea658561afe2b106e7cff179d4cccb782bf27f8b9c306b"
+  },
+  {
+    "batch_id": "batch_10",
+    "available_at": "2026-01-08T21:10:00Z",
+    "received_messages": 144,
+    "duplicate_messages": 0,
+    "rejected_messages": 0,
+    "new_reading_updates": 144,
+    "corrected_reading_updates": 0,
+    "stale_messages": 0,
+    "late_valid_messages": 132,
+    "affected_building_days": [
+      [
+        "B1",
+        "2026-01-08"
+      ],
+      [
+        "B2",
+        "2026-01-08"
+      ],
+      [
+        "B3",
+        "2026-01-08"
+      ]
+    ],
+    "current_unique_readings": 1344,
+    "silver_delta_version": 10,
+    "source_sha256": "81cbe18b375eaef2a50e167b6807d024279cec6590e351a5be301ad54491c335"
+  },
+  {
+    "batch_id": "batch_11",
+    "available_at": "2026-01-09T09:10:00Z",
+    "received_messages": 144,
+    "duplicate_messages": 0,
+    "rejected_messages": 0,
+    "new_reading_updates": 144,
+    "corrected_reading_updates": 0,
+    "stale_messages": 0,
+    "late_valid_messages": 132,
+    "affected_building_days": [
+      [
+        "B1",
+        "2026-01-09"
+      ],
+      [
+        "B2",
+        "2026-01-09"
+      ],
+      [
+        "B3",
+        "2026-01-09"
+      ]
+    ],
+    "current_unique_readings": 1488,
+    "silver_delta_version": 11,
+    "source_sha256": "582ff651375c12bdce2eba54d04766ae6b3c57bdaa7cd4a2b0c2f62f574be3eb"
+  },
+  {
+    "batch_id": "batch_12",
+    "available_at": "2026-01-09T21:10:00Z",
+    "received_messages": 144,
+    "duplicate_messages": 0,
+    "rejected_messages": 0,
+    "new_reading_updates": 144,
+    "corrected_reading_updates": 0,
+    "stale_messages": 0,
+    "late_valid_messages": 132,
+    "affected_building_days": [
+      [
+        "B1",
+        "2026-01-09"
+      ],
+      [
+        "B2",
+        "2026-01-09"
+      ],
+      [
+        "B3",
+        "2026-01-09"
+      ]
+    ],
+    "current_unique_readings": 1632,
+    "silver_delta_version": 12,
+    "source_sha256": "f3f94ea56b1cf1a6321427578922977eee5d1e0b90a0c42b03513b6ecec6d759"
+  },
+  {
+    "batch_id": "batch_13",
+    "available_at": "2026-01-10T09:10:00Z",
+    "received_messages": 144,
+    "duplicate_messages": 0,
+    "rejected_messages": 0,
+    "new_reading_updates": 144,
+    "corrected_reading_updates": 0,
+    "stale_messages": 0,
+    "late_valid_messages": 132,
+    "affected_building_days": [
+      [
+        "B1",
+        "2026-01-10"
+      ],
+      [
+        "B2",
+        "2026-01-10"
+      ],
+      [
+        "B3",
+        "2026-01-10"
+      ]
+    ],
+    "current_unique_readings": 1776,
+    "silver_delta_version": 13,
+    "source_sha256": "32775747edd147be8a7e743babc9f1a7864e28997d293d4b3841f25f21e0c667"
+  },
+  {
+    "batch_id": "batch_14",
+    "available_at": "2026-01-10T21:10:00Z",
+    "received_messages": 144,
+    "duplicate_messages": 0,
+    "rejected_messages": 0,
+    "new_reading_updates": 144,
+    "corrected_reading_updates": 0,
+    "stale_messages": 0,
+    "late_valid_messages": 132,
+    "affected_building_days": [
+      [
+        "B1",
+        "2026-01-10"
+      ],
+      [
+        "B2",
+        "2026-01-10"
+      ],
+      [
+        "B3",
+        "2026-01-10"
+      ]
+    ],
+    "current_unique_readings": 1920,
+    "silver_delta_version": 14,
+    "source_sha256": "87b83726ed13a0cc17503e10bbd6fe527b035009635ffc961dcc616c0608835e"
+  }
+]

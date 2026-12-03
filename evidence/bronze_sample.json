@@ -1,0 +1,52 @@
+[
+  {
+    "receipt_id": "002fa787e46ff7767ce8ce50c8d3d01597f0b75bf5df4588e7fe4a60e14d5d45",
+    "batch_id": "batch_13",
+    "line_number": 13,
+    "source": "batches/batch_13.jsonl",
+    "raw_line": "{\"event_id\": \"e-1-580\", \"interval_start\": \"2026-01-09T22:00:00Z\", \"kwh\": 6.903, \"meter_id\": \"M1\", \"received_at\": \"2026-01-09T22:16:00Z\", \"revision\": 1}\n",
+    "received_at": "2026-01-09T22:16:00Z",
+    "ingested_at": "2026-12-03T17:25:40.232601Z",
+    "pipeline_available_at": "2026-01-10T09:10:00Z"
+  },
+  {
+    "receipt_id": "0047173fbb699795854d67db15652e25655dd1b78eceeeea0e12f754af7ccbc2",
+    "batch_id": "batch_14",
+    "line_number": 95,
+    "source": "batches/batch_14.jsonl",
+    "raw_line": "{\"event_id\": \"e-2-655\", \"interval_start\": \"2026-01-10T16:45:00Z\", \"kwh\": 9.126, \"meter_id\": \"M2\", \"received_at\": \"2026-01-10T17:01:00Z\", \"revision\": 1}\n",
+    "received_at": "2026-01-10T17:01:00Z",
+    "ingested_at": "2026-12-03T17:25:44.042287Z",
+    "pipeline_available_at": "2026-01-10T21:10:00Z"
+  },
+  {
+    "receipt_id": "005386593194131c05763e2da92919981ffe807bd8343cb7300f1366c69a745f",
+    "batch_id": "batch_02",
+    "line_number": 6,
+    "source": "batches/batch_02.jsonl",
+    "raw_line": "{\"event_id\": \"e-3-49\", \"interval_start\": \"2026-01-04T09:15:00Z\", \"kwh\": 18.13, \"meter_id\": \"M3\", \"received_at\": \"2026-01-04T09:31:00Z\", \"revision\": 1}\n",
+    "received_at": "2026-01-04T09:31:00Z",
+    "ingested_at": "2026-12-03T17:24:56.698695Z",
+    "pipeline_available_at": "2026-01-04T21:10:00Z"
+  },
+  {
+    "receipt_id": "00560054dac13807509946a2eb7b48766c0651d619921388a1f3ef8eb43c68d3",
+    "batch_id": "batch_13",
+    "line_number": 27,
+    "source": "batches/batch_13.jsonl",
+    "raw_line": "{\"event_id\": \"e-3-584\", \"interval_start\": \"2026-01-09T23:00:00Z\", \"kwh\": 10.919, \"meter_id\": \"M3\", \"received_at\": \"2026-01-09T23:16:00Z\", \"revision\": 1}\n",
+    "received_at": "2026-01-09T23:16:00Z",
+    "ingested_at": "2026-12-03T17:25:40.232870Z",
+    "pipeline_available_at": "2026-01-10T09:10:00Z"
+  },
+  {
+    "receipt_id": "005de9dde5134a6457ff1d6710d6bd56d72fe64e954af3932a280adf1ec9c874",
+    "batch_id": "batch_13",
+    "line_number": 122,
+    "source": "batches/batch_13.jsonl",
+    "raw_line": "{\"event_id\": \"e-2-616\", \"interval_start\": \"2026-01-10T07:00:00Z\", \"kwh\": 15.157, \"meter_id\": \"M2\", \"received_at\": \"2026-01-10T07:16:00Z\", \"revision\": 1}\n",
+    "received_at": "2026-01-10T07:16:00Z",
+    "ingested_at": "2026-12-03T17:25:40.234758Z",
+    "pipeline_available_at": "2026-01-10T09:10:00Z"
+  }
+]

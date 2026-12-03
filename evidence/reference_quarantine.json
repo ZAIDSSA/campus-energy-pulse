@@ -1,0 +1,8 @@
+[
+  {
+    "receipt_id": "5ee1c40aa2329b638aa0da81384ec44c79dfbd58541a036168b6da4921fd72ec",
+    "batch_id": "batch_02",
+    "raw_line": "{\"event_id\": \"bad\", \"interval_start\": \"2026-01-03T21:30:00Z\", \"kwh\": -4, \"meter_id\": \"M1\", \"received_at\": \"2026-01-03T21:46:00Z\", \"revision\": 1}\n",
+    "reasons": "NEGATIVE_KWH"
+  }
+]
