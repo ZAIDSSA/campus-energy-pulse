@@ -6,6 +6,12 @@
 
 [Open the main notebook in Colab](https://colab.research.google.com/github/ZAIDSSA/campus-energy-pulse/blob/main/Campus_Energy_Pulse.ipynb)
 
+## Verified execution
+
+The final verified code revision is [`73380ea7e36e0bc5e9d53b3a578c17210c56abaa`](https://github.com/ZAIDSSA/campus-energy-pulse/commit/73380ea7e36e0bc5e9d53b3a578c17210c56abaa). [Actual successful run](https://github.com/ZAIDSSA/campus-energy-pulse/actions/runs/47162955073): **13 rule tests and 13 native Delta acceptance checks passed**, using Python 3.12.16, Spark 3.5.8 and Delta 3.3.3. The demo produced **1,920 unique valid readings, 21 building-day rows and 42 feature rows**. [Executed notebook](evidence/Campus_Energy_Pulse_Executed.ipynb) · [Independent reconciliation](evidence/independent_verification.json).
+
+The guide's daily product `building_energy_daily` is stored in the internal Delta `gold` dataset and exported as `evidence/gold.json`; `energy_features` is stored in Delta `features` and exported as `evidence/features.json`. Their keys, units and missing-data behavior are documented in the dictionary.
+
 ## Run from a fresh environment
 
 Use Linux or Colab CPU, Python **3.12**, Java **17**. In Colab select the documented **2026.07 / Python 3.12** runtime, then run all notebook cells. The notebook creates an independent checkout and run directory and installs the pinned dependencies. It does not mount Drive or upload archives there.

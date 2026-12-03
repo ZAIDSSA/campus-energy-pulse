@@ -1,0 +1,13 @@
+{
+  "status": "PASSED",
+  "source_commit": "73380ea7e36e0bc5e9d53b3a578c17210c56abaa",
+  "final_commit": "ba91351de1dc64f82712e21ae7713307a28506d0",
+  "workflow_url": "https://github.com/ZAIDSSA/campus-energy-pulse/actions/runs/47162955073",
+  "archive_sha256": "508f4fc9f7eba1fa3dba4b6582ea4b9e73f1bedc45e8c3816c74fcc3554a3678",
+  "rule_tests": 13,
+  "native_acceptance_checks": 13,
+  "code_cells_executed": 4,
+  "independently_reconciled_gold_rows": 21,
+  "readings": 1920,
+  "bronze_receipts": 1924
+}
