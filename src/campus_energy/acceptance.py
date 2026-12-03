@@ -1,6 +1,7 @@
 """Acceptance evidence is calculated from real Delta tables, not expected text."""
 from pathlib import Path
 from decimal import Decimal
+from datetime import timedelta
 import json
 from .generate import fixture, event, write_dataset
 from .pipeline import Pipeline, atomic_json
@@ -96,16 +97,23 @@ def run_acceptance(spark, root):
     later = utc("2026-01-05T02:00:00Z")
     edge_source = write_dataset(root / "edge_source", ["2026-01-04"], [
         (later, [event("rev2", "M1", base, 16, 2, later)]),
-        (later, [event("rev1", "M1", base, 12, 1, later),
+        (later + timedelta(minutes=1), [event("rev1", "M1", base, 12, 1, later),
                  event("rev2-conflict", "M1", base, 99, 2, later),
-                 event("invalid-rev3", "M1", base, -5, 3, later)])], "edge", 214)
+                 event("invalid-rev3", "M1", base, -5, 3, later),
+                 event("rev2", "M1", base, 70, 2, later)])], "edge", 214)
     edge = Pipeline(spark, edge_source, root / "edge")
     for batch in edge.config["batches"]:
         edge.process(batch)
     reasons = [r["reasons"] for r in edge.rows("quarantine")]
     check("older_invalid_conflicting_revisions", edge.rows("silver")[0]["kwh"] == "16.000"
-          and sorted(reasons) == ["NEGATIVE_KWH", "REVISION_CONFLICT"],
+          and sorted(reasons) == ["EVENT_ID_CONFLICT", "NEGATIVE_KWH", "REVISION_CONFLICT"],
           {"current": edge.rows("silver"), "quarantine_reasons": reasons})
+    try:
+        edge.process({**edge.config["batches"][1], "batch_id": "same-clock-new-batch"})
+        clock_rejected = False
+    except ValueError as exc:
+        clock_rejected = "strictly increasing" in str(exc)
+    check("ambiguous_availability_clock_rejected", clock_rejected, {"rejected_equal_clock": clock_rejected})
     raw_bytes = (source / batches[1]["file"]).read_text()
     stored_raw = "".join(r["raw_line"] for r in sorted(p.rows("bronze"), key=lambda r:r["line_number"])
                         if r["batch_id"] == batches[1]["batch_id"])

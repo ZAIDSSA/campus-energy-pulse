@@ -31,6 +31,11 @@ def digest(value):
     return hashlib.sha256(value.encode("utf-8")).hexdigest()
 
 
+def event_fingerprint(reading):
+    # A transport redelivery may have a new receive time; its reading is the same.
+    return digest(canonical({k: reading[k] for k in ("event_id", "meter_id", "interval_start", "kwh", "revision")}))
+
+
 def validate(raw, registry, available_at):
     """Return normalized reading or explicit quarantine reasons, never impute."""
     try:

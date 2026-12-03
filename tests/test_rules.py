@@ -1,6 +1,6 @@
 import json
 import unittest
-from campus_energy.rules import validate, daily_row, feature_row
+from campus_energy.rules import validate, daily_row, feature_row, event_fingerprint
 
 REG = {"M1": {"building_id": "B1", "high_kwh_threshold": "20"}}
 SCHEDULES = {("B1", d): {"open_local": "09:00", "close_local": "17:00"} for d in range(7)}
@@ -23,6 +23,10 @@ class RuleTests(unittest.TestCase):
     def test_future_receipt(self): self.reject({"received_at": "2026-01-05T10:00:00Z"}, "RECEIVED_AFTER_BATCH_AVAILABILITY")
     def test_bad_json(self): self.assertEqual(validate("{", REG, "2026-01-04T10:00:00Z")[1], ["INVALID_JSON"])
     def test_missing(self): self.assertEqual(validate("{}", REG, "2026-01-04T10:00:00Z")[1], ["MISSING_REQUIRED_FIELD"])
+
+    def test_redelivery_receive_time_is_not_a_reading_change(self):
+        self.assertEqual(event_fingerprint(BASE), event_fingerprint({**BASE, "received_at": "2026-01-04T00:00:00Z"}))
+        self.assertNotEqual(event_fingerprint(BASE), event_fingerprint({**BASE, "kwh": 90}))
 
     def test_daily_null_zero_and_strict_spike(self):
         empty = daily_row("B1", "2026-01-04", [], REG)

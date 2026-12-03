@@ -7,7 +7,7 @@ import csv
 import json
 import os
 
-from .rules import canonical, digest, utc, iso, LOCAL, STEP, validate, daily_row, feature_row
+from .rules import canonical, digest, utc, iso, LOCAL, STEP, validate, daily_row, feature_row, event_fingerprint
 
 SCHEMAS = {
     "bronze": "receipt_id string, batch_id string, line_number long, source string, raw_line string, received_at string, ingested_at string, pipeline_available_at string",
@@ -142,8 +142,8 @@ class Pipeline:
                 raise ValueError("Resume the pending batch before submitting another one")
         else:
             previous = self.checkpoint["last_available_at"]
-            if previous and utc(available_at) < utc(previous):
-                raise ValueError("Simulated availability clock must be monotonic")
+            if previous and utc(available_at) <= utc(previous):
+                raise ValueError("New batches require a strictly increasing availability clock")
             seen = dict(self.checkpoint["seen_events"])
             history = {(r["meter_id"], r["interval_start"], r["revision"]): r for r in self.rows("history")}
             current = {(r["meter_id"], r["interval_start"]): r for r in self.rows("silver")}
@@ -165,7 +165,7 @@ class Pipeline:
                 reading, reasons = validate(raw, self.registry, available_at)
                 if reading:
                     event_id = reading["event_id"]
-                    payload = digest(canonical(reading))
+                    payload = event_fingerprint(reading)
                     if event_id in seen:
                         if seen[event_id] == payload:
                             counts["duplicate_messages"] += 1

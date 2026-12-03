@@ -1,2 +1,2 @@
-{"event_id": "a10", "interval_start": "2026-01-03T21:00:00Z", "kwh": 10, "meter_id": "M1", "received_at": "2026-01-03T21:16:00Z", "revision": 1}
+{"event_id": "a10", "interval_start": "2026-01-03T21:00:00Z", "kwh": 10, "meter_id": "M1", "received_at": "2026-01-03T22:14:00Z", "revision": 1}
 {"event_id": "bad", "interval_start": "2026-01-03T21:30:00Z", "kwh": -4, "meter_id": "M1", "received_at": "2026-01-03T21:46:00Z", "revision": 1}

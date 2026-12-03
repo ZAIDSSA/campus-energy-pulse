@@ -54,7 +54,8 @@ def fixture(root):
     unchanged = event("b7", "M2", start, 7)
     return write_dataset(root, ["2026-01-04", "2026-01-05"], [
         (arrival, [first, second, unchanged]),
-        (arrival + timedelta(minutes=5), [first, event("bad", "M1", start + 2*STEP, -4)]),
+        (arrival + timedelta(minutes=5), [{**first, "received_at": iso(arrival + timedelta(minutes=4))},
+                                         event("bad", "M1", start + 2*STEP, -4)]),
         (arrival + timedelta(minutes=10), [event("correct16", "M1", start+STEP, 16, 2, arrival+timedelta(minutes=9))]),
         (start + timedelta(days=1, hours=2), [event("late24", "M1", start+3*STEP, 24, received=start+timedelta(days=1, hours=1))]),
     ], "fixture", 214)
