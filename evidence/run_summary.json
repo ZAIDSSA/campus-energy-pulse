@@ -1,9 +1,9 @@
 {
-  "source_commit": "54e382a8e4ab8b6a6c19e559615ba843ead8fd28",
+  "source_commit": "73380ea7e36e0bc5e9d53b3a578c17210c56abaa",
   "python": "3.12.16",
   "spark": "3.5.8",
   "delta_spark": "3.3.3",
-  "acceptance_checks": 12,
+  "acceptance_checks": 13,
   "all_passed": true,
   "demo_buildings": 3,
   "demo_days": 7,

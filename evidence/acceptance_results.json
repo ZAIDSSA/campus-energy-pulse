@@ -22,7 +22,7 @@
     "observed": {
       "quarantine": [
         {
-          "receipt_id": "5ee1c40aa2329b638aa0da81384ec44c79dfbd58541a036168b6da4921fd72ec",
+          "receipt_id": "0304199851d926c54fd1af5fd813618d00fe8ba80e33c20c9cdba81a188f7dc0",
           "batch_id": "batch_02",
           "raw_line": "{\"event_id\": \"bad\", \"interval_start\": \"2026-01-03T21:30:00Z\", \"kwh\": -4, \"meter_id\": \"M1\", \"received_at\": \"2026-01-03T21:46:00Z\", \"revision\": 1}\n",
           "reasons": "NEGATIVE_KWH"
@@ -41,7 +41,7 @@
         "affected_building_days": [],
         "current_unique_readings": 3,
         "silver_delta_version": 1,
-        "source_sha256": "54c9e29ac9420ab86b293fb4fe5ccdda8749b1a5b3f910c60f7525aeba2a48dd"
+        "source_sha256": "b8ecca6cf32cde842ccf6e52280b7d7a3ebb8f11740206116e7f1c066a7473b0"
       }
     }
   },
@@ -276,9 +276,17 @@
         }
       ],
       "quarantine_reasons": [
-        "NEGATIVE_KWH",
-        "REVISION_CONFLICT"
+        "EVENT_ID_CONFLICT",
+        "REVISION_CONFLICT",
+        "NEGATIVE_KWH"
       ]
+    }
+  },
+  {
+    "case": "ambiguous_availability_clock_rejected",
+    "passed": true,
+    "observed": {
+      "rejected_equal_clock": true
     }
   },
   {
